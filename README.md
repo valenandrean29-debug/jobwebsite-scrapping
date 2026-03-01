@@ -58,3 +58,8 @@ python eda.py
 
 ## Data Source
 The project uses the [Real Python Fake Jobs](https://realpython.github.io/fake-jobs/) static site as its data source.
+
+## Project Page URL
+https://roadmap.sh/projects/job-listings-scraper
+
+
